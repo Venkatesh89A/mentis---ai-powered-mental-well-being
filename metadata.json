@@ -1,0 +1,7 @@
+{
+  "name": "MENTIS - AI-Powered Mental Well-being",
+  "description": "A high-performance mental health platform featuring real-time tracking dashboards and an empathetic AI emotional support agent.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
